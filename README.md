@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ahmadrizal1st.com">
+<a href="https://ahmadrizal1st.com/#contact">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.webp">
     <img src="assets/banner-dark.webp" width="100%" alt="Ahmad Rizal, with an astronaut waving while planets orbit around it">
@@ -11,15 +11,15 @@
 
 Software engineer in Yogyakarta, Indonesia. I turn daily paperwork into web applications that are fast and easy to use.
 
-<a href="https://ahmadrizal1st.com"><img src="https://img.shields.io/badge/Portfolio-2a00ff?style=for-the-badge" alt="Portfolio"></a>
-<a href="https://ahmadrizal1st.com/resume"><img src="https://img.shields.io/badge/Resume-7300ff?style=for-the-badge" alt="Resume"></a>
-<a href="https://www.linkedin.com/in/ahmadrizal1st"><img src="https://img.shields.io/badge/LinkedIn-3d3d46?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/ahmadrizal1st"><img src="https://img.shields.io/badge/Instagram-3d3d46?style=for-the-badge" alt="Instagram"></a>
-<a href="mailto:ahmadrizal1st@gmail.com"><img src="https://img.shields.io/badge/Email-3d3d46?style=for-the-badge" alt="Email"></a>
+<a href="https://ahmadrizal1st.com"><img src="assets/icons/btn-portfolio.svg" height="48" alt="Portfolio"></a>
+<a href="https://ahmadrizal1st.com/resume"><img src="assets/icons/btn-resume.svg" height="48" alt="Resume"></a>
+<a href="https://www.linkedin.com/in/ahmadrizal1st"><img src="assets/icons/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/ahmadrizal1st"><img src="assets/icons/btn-instagram.svg" height="48" alt="Instagram"></a>
+<a href="mailto:ahmadrizal1st@gmail.com"><img src="assets/icons/btn-email.svg" height="48" alt="Email"></a>
 
 </div>
 
-## About me
+## <img src="assets/icons/astronaut.svg" width="44" align="absmiddle" alt=""> About me
 
 I build the parts of an application people don't see: the databases, the integrations, and the logic that keeps everything running.
 
@@ -27,7 +27,7 @@ I build the parts of an application people don't see: the databases, the integra
 - Studying Informatics (Software Engineering) at **Universitas AKPRIND Indonesia**, where I have assisted 7 programming courses
 - **Open to full-time software engineer roles**
 
-## Selected work
+## <img src="assets/icons/planet.svg" width="44" align="absmiddle" alt=""> Selected work
 
 <table>
   <tr>
@@ -74,7 +74,7 @@ I build the parts of an application people don't see: the databases, the integra
   </tr>
 </table>
 
-## Tech stack
+## <img src="assets/icons/satellite.svg" width="44" align="absmiddle" alt=""> Tech stack
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,ts,js,py,go,kotlin,react,nextjs,tailwind,nodejs,fastapi,postgres,mysql,mongodb,redis,prisma,docker,linux,git,figma&perline=11&theme=light">
@@ -83,7 +83,7 @@ I build the parts of an application people don't see: the databases, the integra
 
 **AI:** RAG, pgvector, ChromaDB, MCP, agent memory, agent skills, OCR, Whisper
 
-## Research
+## <img src="assets/icons/telescope.svg" width="44" align="absmiddle" alt=""> Research
 
 - [Kilonin: A Circular Economy Platform Based on Design Science Research](https://doi.org/10.33369/bicemba.3.2026.1319), BICEMBA 2026
 - Performance and Accuracy Evaluation of PostgreSQL-pgvector and ChromaDB in Docker Containers, ICERA 2026
@@ -91,7 +91,7 @@ I build the parts of an application people don't see: the databases, the integra
 
 [All 6 papers](https://ahmadrizal1st.com/#paper)
 
-## Contributions
+## <img src="assets/icons/rocket.svg" width="44" align="absmiddle" alt=""> Contributions
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadrizal1st/ahmadrizal1st/output/github-snake.svg">
