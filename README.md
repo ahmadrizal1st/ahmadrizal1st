@@ -1,57 +1,99 @@
 <div align="center">
-<img  src="https://media0.giphy.com/media/gH1jGsCnQBiFHWMFzh/giphy.gif?cid=6c09b9524568iwd5yz94xq5qq9bmvryw5evgr7mqxbu261bc&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=g" width="100%" alt="AHMAD RIZAL">
+
+<a href="https://ahmadrizal1st.com">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.webp">
+    <img src="assets/banner-dark.webp" width="100%" alt="Ahmad Rizal, with an astronaut waving while planets orbit around it">
+  </picture>
+</a>
+
+<h3>I help build software for hospitals, libraries, and schools.</h3>
+
+Software engineer in Yogyakarta, Indonesia. I turn daily paperwork into web applications that are fast and easy to use.
+
+<a href="https://ahmadrizal1st.com"><img src="https://img.shields.io/badge/Portfolio-2a00ff?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://ahmadrizal1st.com/resume"><img src="https://img.shields.io/badge/Resume-7300ff?style=for-the-badge" alt="Resume"></a>
+<a href="https://www.linkedin.com/in/ahmadrizal1st"><img src="https://img.shields.io/badge/LinkedIn-3d3d46?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/ahmadrizal1st"><img src="https://img.shields.io/badge/Instagram-3d3d46?style=for-the-badge" alt="Instagram"></a>
+<a href="mailto:ahmadrizal1st@gmail.com"><img src="https://img.shields.io/badge/Email-3d3d46?style=for-the-badge" alt="Email"></a>
+
 </div>
 
-<div align="center">
+## About me
 
-  <img src="https://komarev.com/ghpvc/?username=ahmadrizal1st&label=Profile%20views&color=0e75b6&style=flat" alt="ahmadrizal1st" /> 
+I build the parts of an application people don't see: the databases, the integrations, and the logic that keeps everything running.
 
-  <a href="https://www.linkedin.com/in/ahmad-rizal-indo?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077b5?style=flat&logo=Linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.facebook.com/share/1A2XFsdJu6/">
-    <img src="https://img.shields.io/badge/-Facebook-316ff6?style=flat&logo=Facebook&logoColor=white">
-  </a>
-  <a href="https://www.instagram.com/ahmadrizal1st?igsh=ZmxvZmdzdGcwcGxz">
-    <img src="https://img.shields.io/badge/-Instagram-ee2a7b?style=flat&logo=Instagram&logoColor=white">
-  </a>
-</div>
-<div align="center">
-  <a href="https://github.com/ahmadrizal1st?tab=followers">
-    <img src="https://img.shields.io/github/followers/ahmadrizal1st.svg?style=social&label=Follow">
-  </a>
-</div>
+- Now working on a library backoffice at **PT Enam Kubuku Indonesia** and an internship management platform at **PT Efea Inovasi Solusi**
+- Studying Informatics (Software Engineering) at **Universitas AKPRIND Indonesia**, where I have assisted 7 programming courses
+- **Open to full-time software engineer roles**
 
-<h1 align="center">Software Engineer</h1>
+## Selected work
 
-<img src="https://media4.giphy.com/media/dxn6fRlTIShoeBr69N/giphy.gif?cid=6c09b9521dmu2yrce8inobfi8o1x74s8mvoxgea46sz2ekne&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=g" width="30%" align="right" alt="AHMAD RIZAL">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ahmadrizal1st.com/project/59b3476b-1bf9-4408-8115-7393900d3c0d"><img src="assets/arsis.webp" width="100%" alt="Arsis dashboard"></a>
+      <h3>Arsis</h3>
+      <p>Internship management for schools: placement, assessment, and certificates in one place.</p>
+      <p><code>Laravel</code> <code>PostgreSQL</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ahmadrizal1st.com/project/5007b31f-2345-4e52-9a91-159a885b5ba7"><img src="assets/bo-perpus.webp" width="100%" alt="BO Perpus book recommendations page"></a>
+      <h3>BO Perpus</h3>
+      <p>Multi-tenant backoffice where digital libraries manage books, members, and reports.</p>
+      <p><code>Laravel</code> <code>Tailwind CSS</code> <code>Playwright</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ahmadrizal1st/mora"><img src="assets/mora.webp" width="100%" alt="Mora finance dashboard"></a>
+      <h3>Mora</h3>
+      <p>Personal finance app that reads transactions from text, receipts, PDFs, and voice, with failover across LLM providers.</p>
+      <p><code>React</code> <code>Laravel</code> <code>FastAPI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ahmadrizal1st/website-humanika"><img src="assets/humanika.webp" width="100%" alt="HUMANIKA website and admin dashboard"></a>
+      <h3>HUMANIKA</h3>
+      <p>Organization platform for the campus Informatics student association, used by 50+ members.</p>
+      <p><code>Next.js</code> <code>Prisma</code> <code>MongoDB</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ahmadrizal1st/keeper-app"><img src="assets/keeper-app.webp" width="100%" alt="Keeper App screens"></a>
+      <h3>Keeper App</h3>
+      <p>Offline-first Android file storage with cloud sync.</p>
+      <p><code>Kotlin</code> <code>Room</code> <code>Firebase</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ahmadrizal1st.com/project/a006c649-33c9-4180-86d3-52deb8a0abac"><img src="assets/kilonin.webp" width="100%" alt="Kilonin mobile app screens"></a>
+      <h3>Kilonin</h3>
+      <p>Mobile app design for selling household waste to nearby collectors. UX Design finalist at ITCC 2026.</p>
+      <p><code>Figma</code> <code>UX Design</code></p>
+    </td>
+  </tr>
+</table>
 
-### 👨‍💻 About Me
-
-- 👋 Hi, I'm **Ahmad Rizal**, a passionate **Software Engineer** student at **Universitas AKPRIND Indonesia**.
-- 🏗️ I build **robust, scalable software systems** with focus on clean architecture, performance, and maintainability.
-- 🛠️ **Technical Expertise:**  
-  - **Languages:** JavaScript/TypeScript, PHP, Kotlin, Dart
-  - **Frameworks:** Next.js, Laravel, Flutter
-  - **Infrastructure & Tools:** Docker, Git, CI/CD, REST APIs
-- 🚀 Passionate about solving complex technical problems and continuously learning modern software development practices.
-- 📍 Based in **Yogyakarta, Indonesia**.
-
-I'm actively looking for software engineering roles where I can contribute to meaningful projects, grow my technical skills, and deliver high-quality solutions. Let's connect and discuss how we can build something great! 🚀
-
-<h3 align=center>📊 My GitHub Stats</h3>
-
-<div align="center">  
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmadrizal1st&show_icons=true&bg_color=292929&icon_color=ffffff&text_color=ffffff&title_color=ffffff&hide_border=true" alt="GitHub Stats" />
-  <img alt="Top langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadrizal1st&layout=compact&langs_count=8&hide=jupyter%20notebook,html,css,java"/>
-</div>
-
+## Tech stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadrizal1st/ahmadrizal1st/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadrizal1st/ahmadrizal1st/output/github-snake.svg" />
-
-  <img alt="github-snake" src="https://raw.githubusercontent.com/ahmadrizal1st/ahmadrizal1st/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,ts,js,py,go,kotlin,react,nextjs,tailwind,nodejs,fastapi,postgres,mysql,mongodb,redis,prisma,docker,linux,git,figma&perline=11&theme=light">
+  <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,py,go,kotlin,react,nextjs,tailwind,nodejs,fastapi,postgres,mysql,mongodb,redis,prisma,docker,linux,git,figma&perline=11&theme=dark" alt="PHP, Laravel, TypeScript, JavaScript, Python, Go, Kotlin, React, Next.js, Tailwind CSS, Node.js, FastAPI, PostgreSQL, MySQL, MongoDB, Redis, Prisma, Docker, Linux, Git, Figma">
 </picture>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+**AI:** RAG, pgvector, ChromaDB, MCP, agent memory, agent skills, OCR, Whisper
+
+## Research
+
+- [Kilonin: A Circular Economy Platform Based on Design Science Research](https://doi.org/10.33369/bicemba.3.2026.1319), BICEMBA 2026
+- Performance and Accuracy Evaluation of PostgreSQL-pgvector and ChromaDB in Docker Containers, ICERA 2026
+- [Web-Based Information System for the HUMANIKA Student Association](https://doi.org/10.34151/jurtek.v19i1.5576) (in Indonesian), Jurnal Teknologi 2026
+
+[All 6 papers](https://ahmadrizal1st.com/#paper)
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadrizal1st/ahmadrizal1st/output/github-snake.svg">
+  <img src="https://raw.githubusercontent.com/ahmadrizal1st/ahmadrizal1st/output/github-snake-dark.svg" width="100%" alt="Snake eating my GitHub contribution graph">
+</picture>
