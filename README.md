@@ -107,6 +107,12 @@ I build the parts of an application people don't see: the databases, the integra
       <p>Dashboard design for tutoring centers: class schedule, attendance, and student packages.</p>
       <p><code>Go</code> <code>React</code> <code>PostgreSQL</code></p>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://www.ahmadrizal1st.com/project/nitisaka-studio"><img src="assets/nitisaka-studio.webp" width="100%" alt="Nitisaka Studio website"></a>
+      <h3>Nitisaka Studio</h3>
+      <p>Showcase, portfolio, and template marketplace site for Nitisaka Studio. <a href="https://nitisakastudio.com">nitisakastudio.com</a></p>
+      <p><code>Astro</code> <code>React</code> <code>Supabase</code></p>
+    </td>
   </tr>
 </table>
 
